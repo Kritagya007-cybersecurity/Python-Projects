@@ -9,5 +9,5 @@ A Python script which checks for open ports on a target IP Address un=sing `sock
 - Working with Python's `socket` library to initiate connections.
 - Handling connection timeouts and errors.
 
-### ⚠️ Disclaimer ⚠️
+### ⚠️ Disclaimer
 Use this tools only on the networks or devices you have explicit permission to test.

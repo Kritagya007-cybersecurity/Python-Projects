@@ -3,9 +3,9 @@ This repository is a collection of tools that I've built during my Cybersecurity
 
 ### General Setup & Requirements
 Before running any of the tools in this repository, ensure your environment meets these requirements:
-- **Python 3.10+**: All scripts are written for Python 3. Check your version with `python -version`.
-- **Terminal/Command Line**: You must be comfortable with the terminal of your Operating System to navigate between file.
-- **Cloning the repos**: To get all the files at once, use:- `git clone https://github.com/Kritagya-cybersecurity/Python-Projects.git` (to run this command you must have Git in your system)
+- **Python 3.10+**: All scripts are written for Python 3. Check your version with `python --version`. (if not download it from `https://www.python.org/downloads/`)
+- **Terminal/Command Line**: You must be comfortable with the terminal of your Operating System to navigate between files.
+- **Cloning the repos**: To get all the files at once, use:- `git clone https://github.com/Kritagya007-cybersecurity/Python-Projects.git` (to run this command you must have Git in your system)
 
 ## 🛠️ Project 1: Basic Port Scanner
 A Python script which checks for open ports on a target IP Address using `socket` library.
